@@ -42,9 +42,11 @@
 
 ![](https://raw.githubusercontent.com/Qliangw/notion_sync_data/main/img/invite.png)
 
-#### database_id(book movie music)
+#### ~~database_id(book movie music)~~
 
-运行初始化后再填写
+自动保存了，不用在填写了
+
+~~运行初始化后再填写~~
 
 ## 使用工具
 
@@ -60,16 +62,13 @@
 
    <img src="https://raw.githubusercontent.com/Qliangw/notion_sync_data/main/img/init.png" style="zoom: 67%;" />
 
-   ​	网页查看数据库
+   ​	~~网页查看数据库~~
 
-   <img src="https://raw.githubusercontent.com/Qliangw/notion_sync_data/main/img/notion_db.png" style="zoom: 50%;" />
-
-2. 打开刚刚创建的数据库，复制数据库id到`config.yaml`对应位置
-
+2. ~~打开刚刚创建的数据库，复制数据库id到`config.yaml`对应位置~~
 
 ### 自动导入
 
 运行命令 `python run.py -m book -s wish`
 
-> 目前仅支持图书的 想看 、在看、 看过的导入
+> 目前支持媒体【图书、音乐】的所有状态【想看、在看、看过】的导入
 
